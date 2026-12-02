@@ -273,7 +273,7 @@ export default function AmrutSanjivani() {
                   Distributor Enquiry
                 </Link>
                 <a
-                  href="mailto:amrut@sanjivani-agri.coop"
+                  href="mailto:contact@sanjivaniedge.com"
                   className="inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-full bg-white/10 border border-white/15 hover:bg-white/15 text-white text-sm font-semibold transition-colors"
                 >
                   Email Brand Team

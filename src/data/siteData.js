@@ -52,13 +52,13 @@ export const contactInfo = {
     name: "Sahakar Maharshi Shankar Rao Kolhe Sahakari Sakhar Karkhana Ltd.",
     address: "Sanjivani Nagar, Post — Saikheda, Taluka — Sindkhed Raja, District — Buldhana, Maharashtra 443 203",
     phone: ["+91 7266 202 400", "+91 7266 202 401"],
-    email: ["info@sanjivani-agri.coop", "cane.dev@sanjivani-agri.coop"],
+    email: ["contact@sanjivaniedge.com"],
     workingHours: "Factory operational 24×7 during crushing season (Nov–Feb). Cane Development Office: Mon–Sat, 9:00 AM – 6:00 PM IST."
   },
   caneDevelopmentOffice: {
     name: "Cane Development & Farmer Helpdesk",
     phone: ["+91 7266 202 450"],
-    email: ["farmerhelpdesk@sanjivani-agri.coop"],
+    email: ["contact@sanjivaniedge.com"],
     officer: "Shri. Rajendra Patil — Chief Cane Development Officer"
   },
   mapEmbed: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3721.123456789!2d76.123456!3d20.123456!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjDCsDA3JzI0LjQiTiA3NsKwMDcnMjQuNCJF!5e0!3m2!1sen!2sin!4v1234567890"

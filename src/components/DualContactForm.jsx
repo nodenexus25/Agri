@@ -63,7 +63,7 @@ export default function DualContactForm() {
               {[
                 { k: "Factory Reception", v: "+91 7266 202 400", Ico: Phone },
                 { k: "Sales & Exports", v: "+91 7266 202 401", Ico: Phone },
-                { k: "General Email", v: "info@sanjivani-agri.coop", Ico: Mail }
+                { k: "General Email", v: "contact@sanjivaniedge.com", Ico: Mail }
               ].map((it) => (
                 <div key={it.k} className="flex items-start gap-3">
                   <span className="w-8 h-8 shrink-0 rounded-xl bg-white/10 border border-white/10 flex items-center justify-center mt-0.5">

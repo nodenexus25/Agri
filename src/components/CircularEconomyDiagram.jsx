@@ -1,24 +1,25 @@
 import { motion } from "framer-motion";
+import Img from "./Img";
 
 const byProductLabels = [
-  { key: "1", name: "Refined Sugar", image: "/prod/1.png" },
-  { key: "2", name: "Molasses", image: "/prod/2.png" },
-  { key: "3", name: "Bagasse", image: "/prod/3.png" },
-  { key: "4", name: "Organic Manure", image: "/prod/4.png" },
-  { key: "5", name: "Ethanol", image: "/prod/5.png" }
+  { key: "1", name: "Refined Sugar", image: "/images/prod-1.webp" },
+  { key: "2", name: "Molasses", image: "/images/prod-2.webp" },
+  { key: "3", name: "Bagasse", image: "/images/prod-3.webp" },
+  { key: "4", name: "Organic Manure", image: "/images/prod-4.webp" },
+  { key: "5", name: "Ethanol", image: "/images/prod-5.webp" }
 ];
 
 export default function CircularEconomyDiagram({ compact = false }) {
   return (
     <div
-      className="relative w-full rounded-[36px] md:rounded-[44px] overflow-hidden"
+      className="relative w-full rounded-[28px] sm:rounded-[36px] md:rounded-[44px] overflow-hidden"
       style={{ backgroundColor: "#F8F7F2" }}
     >
       <div
         className={`relative ${
           compact
-            ? "px-4 py-8 md:px-10 md:py-14 lg:px-14 lg:py-18"
-            : "px-4 py-10 md:px-12 md:py-18 lg:px-18 lg:py-24"
+            ? "px-3 py-6 sm:px-4 sm:py-8 md:px-10 md:py-14 lg:px-14 lg:py-18"
+            : "px-3 py-8 sm:px-4 sm:py-10 md:px-12 md:py-18 lg:px-18 lg:py-24"
         }`}
       >
         <div
@@ -33,18 +34,18 @@ export default function CircularEconomyDiagram({ compact = false }) {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-40px" }}
             transition={{ duration: 0.85, ease: [0.22, 1, 0.36, 1] }}
-            className="relative w-full mx-auto overflow-hidden rounded-[28px] md:rounded-[36px]"
+            className="relative w-full mx-auto overflow-hidden rounded-[18px] sm:rounded-[28px] md:rounded-[36px]"
             style={{
               maxWidth: compact ? "1080px" : "1180px",
               boxShadow:
                 "0 1px 0 rgba(255,255,255,0.9) inset, 0 24px 70px -40px rgba(27,94,32,0.35)"
             }}
           >
-            <img
-              src="/circular model.png"
+            <Img
+              src="/images/circular-model.webp"
+              sizes="(min-width: 1280px) 1180px, 92vw"
               alt="Sanjivani Agriculture Circular Economy Model — One stalk of cane. Five value streams. Zero waste."
               className="w-full h-auto block"
-              loading="lazy"
               onError={(e) => {
                 e.currentTarget.style.display = "none";
               }}
@@ -84,11 +85,11 @@ export default function CircularEconomyDiagram({ compact = false }) {
                   }}
                 >
                   <div className="relative aspect-[4/3] overflow-hidden">
-                    <img
+                    <Img
                       src={p.image}
+                      sizes="(min-width: 768px) 20vw, (min-width: 640px) 33vw, 50vw"
                       alt={p.name}
                       className="w-full h-full object-cover transition-transform duration-[900ms] ease-out group-hover:scale-[1.04]"
-                      loading="lazy"
                       onError={(e) => {
                         e.currentTarget.style.display = "none";
                       }}

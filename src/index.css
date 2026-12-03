@@ -5,6 +5,18 @@
 @layer base {
   html {
     scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  /* guard against sideways scrolling on small screens from decorative blobs;
+     `clip` (unlike `hidden`) keeps position: sticky working */
+  html,
+  body {
+    overflow-x: clip;
+  }
+
+  img {
+    max-width: 100%;
   }
 
   body {

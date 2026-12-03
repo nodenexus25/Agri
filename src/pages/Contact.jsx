@@ -14,7 +14,7 @@ import PageHeader from "../components/PageHeader";
 import DualContactForm from "../components/DualContactForm";
 import { contactInfo } from "../data/siteData";
 
-const heroImage = "/contact.png";
+const heroImage = "/images/hero-contact.webp";
 
 export default function Contact() {
   return (
@@ -32,6 +32,7 @@ export default function Contact() {
         lead="Product, partnership, or membership enquiries — reach the right desk directly. Average response under 48 hours."
         backgroundImage={heroImage}
         tone="neutral"
+        objectPosition="72% center"
       />
 
       <section className="relative py-20 md:py-28">
@@ -41,11 +42,11 @@ export default function Contact() {
           </div>
 
           <div className="grid lg:grid-cols-5 gap-5 md:gap-7">
-            <div className="lg:col-span-3 rounded-[32px] md:rounded-[36px] overflow-hidden border border-neutral-dark/8 bg-neutral-light aspect-[16/10] md:aspect-auto md:min-h-[480px]">
+            <div className="lg:col-span-3 rounded-[28px] md:rounded-[36px] overflow-hidden border border-neutral-dark/8 bg-neutral-light h-[320px] sm:h-[400px] lg:h-auto lg:min-h-[480px]">
               <iframe
                 title="Sanjivani Sugar Factory Location"
                 src={contactInfo.mapEmbed}
-                className="w-full h-full border-0 min-h-[360px] md:min-h-[480px] grayscale contrast-[1.05] hover:grayscale-0 transition-all duration-500"
+                className="w-full h-full border-0 lg:min-h-[480px] grayscale contrast-[1.05] hover:grayscale-0 transition-all duration-500"
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
               />
@@ -92,7 +93,7 @@ export default function Contact() {
 
       <section className="relative pb-20 md:pb-28">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="relative rounded-[40px] md:rounded-[48px] overflow-hidden bg-gradient-to-br from-cane-green-dark via-cane-green to-cane-green-dark text-neutral-light p-8 md:p-14 lg:p-18">
+          <div className="relative rounded-[28px] sm:rounded-[40px] md:rounded-[48px] overflow-hidden bg-gradient-to-br from-cane-green-dark via-cane-green to-cane-green-dark text-neutral-light p-6 sm:p-8 md:p-14 lg:p-18">
             <div
               aria-hidden
               className="absolute -top-20 -right-20 w-[420px] h-[420px] rounded-full bg-harvest-gold/20 blur-3xl"
@@ -103,7 +104,7 @@ export default function Contact() {
                   <Users size={13} />
                   Walk-ins Welcome
                 </p>
-                <h2 className="font-display text-4xl md:text-5xl lg:text-6xl font-semibold leading-[1.05] tracking-tight max-w-3xl">
+                <h2 className="font-display text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-semibold leading-[1.08] sm:leading-[1.05] tracking-tight max-w-3xl">
                   Prefer a visit? Doors open to every farmer-member.
                 </h2>
                 <p className="mt-5 text-sm md:text-base text-white/80 leading-relaxed max-w-xl">
@@ -111,7 +112,7 @@ export default function Contact() {
                   admin building, ground floor. Guest rooms available for outstation delegates.
                 </p>
               </div>
-              <div className="lg:col-span-2 md:pl-6 space-y-3.5">
+              <div className="lg:col-span-2 lg:pl-6 space-y-3.5">
                 <div className="rounded-[24px] bg-white/[0.07] border border-white/10 backdrop-blur p-5">
                   <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-white/55 mb-3">
                     Directions
@@ -129,12 +130,12 @@ export default function Contact() {
                         <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-white/55 mt-0.5">
                           {k}
                         </p>
-                        <p className="text-sm font-medium text-right">{v}</p>
+                        <p className="text-sm font-medium text-right min-w-0">{v}</p>
                       </li>
                     ))}
                   </ul>
                 </div>
-                <div className="grid grid-cols-2 gap-3">
+                <div className="grid grid-cols-1 min-[400px]:grid-cols-2 gap-3">
                   <a
                     href={`tel:${contactInfo.factory.phone[0].replace(/\s/g, "")}`}
                     className="group inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-full bg-harvest-gold hover:bg-harvest-gold-light text-neutral-dark text-sm font-semibold transition-colors"
@@ -157,7 +158,7 @@ export default function Contact() {
                     <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-white/55 mb-1">
                       General Correspondence
                     </p>
-                    <p className="text-sm text-white/85">{contactInfo.factory.email[0]}</p>
+                    <p className="text-sm text-white/85 break-all">{contactInfo.factory.email[0]}</p>
                   </div>
                 </div>
               </div>
@@ -186,7 +187,7 @@ function ContactCard({ Icon, eyebrow, title, rows, tone = "neutral" }) {
   }[tone];
 
   return (
-    <div className="relative bg-white rounded-[28px] md:rounded-[32px] border border-neutral-dark/6 p-6 md:p-7 overflow-hidden">
+    <div className="relative bg-white rounded-[24px] md:rounded-[32px] border border-neutral-dark/6 p-5 sm:p-6 md:p-7 overflow-hidden">
       <div
         aria-hidden
         className="absolute -top-16 -right-16 w-44 h-44 rounded-full bg-neutral-dark/[0.03]"
@@ -214,7 +215,7 @@ function ContactCard({ Icon, eyebrow, title, rows, tone = "neutral" }) {
               <dt className="text-[11px] font-semibold uppercase tracking-[0.14em] text-neutral-mid mt-0.5 shrink-0">
                 {k}
               </dt>
-              <dd className="text-sm md:text-[14px] font-medium text-neutral-dark leading-relaxed text-right">
+              <dd className="min-w-0 text-sm md:text-[14px] font-medium text-neutral-dark leading-relaxed text-right break-words [overflow-wrap:anywhere]">
                 {v}
               </dd>
             </div>

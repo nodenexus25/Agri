@@ -1,4 +1,5 @@
 import { motion } from "framer-motion";
+import Img from "./Img";
 import * as LucideIcons from "lucide-react";
 import { CircleDot, Flag, TrendingUp, Zap, Award, Users, Factory, Flame } from "lucide-react";
 
@@ -78,8 +79,9 @@ export default function Timeline({ items }) {
                 >
                   {item.image && (
                     <figure className="relative overflow-hidden rounded-[24px] md:rounded-[28px] border border-neutral-dark/8 shadow-[0_18px_40px_-24px_rgba(26,26,26,0.35)] aspect-[8/3] md:aspect-[16/5] bg-neutral-light">
-                      <img
+                      <Img
                         src={item.image}
+                        sizes="(min-width: 768px) 45vw, 85vw"
                         alt={`${item.year} — ${item.label}`}
                         className="w-full h-full object-cover"
                         onError={(e) => {

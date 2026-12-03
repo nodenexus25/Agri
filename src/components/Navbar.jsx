@@ -2,6 +2,7 @@ import { useState, useEffect } from "react";
 import { Link, NavLink, useLocation } from "react-router-dom";
 import { motion, AnimatePresence } from "framer-motion";
 import { Menu, X } from "lucide-react";
+import Img from "./Img";
 
 const navLinks = [
   { to: "/", label: "Home" },
@@ -47,11 +48,13 @@ export default function Navbar() {
               : "bg-neutral-light/50 border-white/30"
           } [backdrop-filter:blur(16px)_saturate(1.6)]`}
         >
-          <div className="flex items-center justify-between pl-5 sm:pl-7 pr-3 sm:pr-5 h-[72px] md:h-20">
-            <Link to="/" className="flex items-center gap-4 group">
-              <span className="w-[62px] h-[62px] rounded-2xl flex items-center justify-center overflow-hidden bg-white shadow-sm ring-1 ring-neutral-dark/5 shrink-0">
-                <img
-                  src="/Sanjivani Group 2(1).png"
+          <div className="flex items-center justify-between gap-2 pl-3 sm:pl-7 pr-2 sm:pr-5 h-16 sm:h-[72px] md:h-20">
+            <Link to="/" className="flex items-center gap-2.5 sm:gap-4 group min-w-0">
+              <span className="w-12 h-12 sm:w-[62px] sm:h-[62px] rounded-xl sm:rounded-2xl flex items-center justify-center overflow-hidden bg-white shadow-sm ring-1 ring-neutral-dark/5 shrink-0">
+                <Img
+                  src="/images/logo-sanjivani-group.webp"
+                  sizes="62px"
+                  priority
                   alt="Sanjivani Group"
                   className="w-full h-full object-contain"
                   onError={(e) => {
@@ -60,11 +63,11 @@ export default function Navbar() {
                   }}
                 />
               </span>
-              <div className="leading-tight">
-                <p className="font-display text-[15px] md:text-base font-semibold text-neutral-dark tracking-tight">
+              <div className="leading-tight min-w-0">
+                <p className="font-display text-[14px] sm:text-[15px] md:text-base font-semibold text-neutral-dark tracking-tight">
                   Sanjivani <span className="text-cane-green">Agriculture</span>
                 </p>
-                <p className="text-[10px] md:text-[11px] text-neutral-mid uppercase tracking-[0.18em] -mt-0.5">
+                <p className="text-[9px] sm:text-[10px] md:text-[11px] text-neutral-mid uppercase tracking-[0.12em] sm:tracking-[0.18em] -mt-0.5 truncate">
                   Sanjivani Brand &middot; Since &middot; 1962
                 </p>
               </div>
@@ -104,7 +107,7 @@ export default function Navbar() {
 
             <button
               onClick={() => setOpen((v) => !v)}
-              className={`lg:hidden ml-2 w-10 h-10 rounded-full flex items-center justify-center text-neutral-dark hover:bg-neutral-dark/5 transition-colors ${
+              className={`lg:hidden shrink-0 w-10 h-10 rounded-full flex items-center justify-center text-neutral-dark hover:bg-neutral-dark/5 transition-colors ${
                 scrolled ? "opacity-100" : "opacity-70"
               }`}
               aria-label="Toggle menu"

@@ -13,8 +13,9 @@ import {
 } from "lucide-react";
 import SEO from "../components/SEO";
 import PageHeader from "../components/PageHeader";
+import Img from "../components/Img";
 
-const heroImage = "/amrut sanjivani.png";
+const heroImage = "/images/hero-amrut-sanjivani.webp";
 
 const productShowcase = [
   {
@@ -22,21 +23,21 @@ const productShowcase = [
     tagline: "Pure. Sparkling. Everyday sweetness.",
     size: "1kg · 5kg · 25kg",
     use: "Tea, coffee, sweets, baking, daily home use",
-    img: "/amrut/1.png"
+    img: "/images/amrut-1.webp"
   },
   {
     name: "Amrut Sanjivani Natural Brown Sugar",
     tagline: "Unrefined warmth for chai and laddoos.",
     size: "500g · 1kg",
     use: "Masala chai, traditional sweets, porridge",
-    img: "/amrut/2.png"
+    img: "/images/amrut-2.webp"
   },
   {
     name: "Sanjivani Organic Manure",
     tagline: "From our press mud, back to your fields.",
     size: "25kg · 50kg sacks",
     use: "Sugarcane, horticulture, vegetables, orchards",
-    img: "/amrut/3.png"
+    img: "/images/amrut-3.webp"
   }
 ];
 
@@ -56,6 +57,7 @@ export default function AmrutSanjivani() {
         lead="Our consumer brand built on the cooperative promise — from farmer-owned fields to family-owned kitchens. Nothing added, nothing hidden."
         backgroundImage={heroImage}
         tone="harvest"
+        objectPosition="65% center"
       />
 
       <section className="relative py-20 md:py-28">
@@ -73,7 +75,7 @@ export default function AmrutSanjivani() {
                   <Sparkles size={12} />
                   Our Consumer Promise
                 </p>
-                <h2 className="font-display text-4xl md:text-5xl font-semibold text-neutral-dark tracking-tight leading-[1.05]">
+                <h2 className="font-display text-3xl sm:text-4xl md:text-5xl font-semibold text-neutral-dark tracking-tight leading-[1.05]">
                   One of the most reliable agri-product suppliers in the region.
                 </h2>
                 <p className="text-[15px] md:text-base text-neutral-dark/75 leading-relaxed">
@@ -117,19 +119,20 @@ export default function AmrutSanjivani() {
               transition={{ duration: 0.6, delay: 0.1 }}
               className="lg:col-span-7"
             >
-              <div className="relative rounded-[32px] md:rounded-[40px] overflow-hidden aspect-[4/3] bg-neutral-cream">
-                <img
-                  src="/amrut/Factory.JPG"
+              <div className="relative rounded-[28px] md:rounded-[40px] overflow-hidden aspect-[4/5] sm:aspect-[4/3] bg-neutral-cream">
+                <Img
+                  src="/images/factory.webp"
+                  sizes="(min-width: 1280px) 700px, (min-width: 1024px) 56vw, 92vw"
                   alt="Modern packaging line"
                   className="w-full h-full object-cover object-center"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-neutral-dark/80 via-neutral-dark/10 to-transparent" />
-                <div className="absolute bottom-6 left-6 right-6 text-neutral-light max-w-lg">
+                <div className="absolute bottom-5 left-5 right-5 sm:bottom-6 sm:left-6 sm:right-6 text-neutral-light max-w-lg">
                   <p className="text-[11px] font-semibold uppercase tracking-[0.18em] text-harvest-gold mb-2">
                     <Factory size={12} className="inline mr-1.5" />
                     Technology & Modern Equipment
                   </p>
-                  <p className="font-display text-2xl md:text-3xl font-semibold tracking-tight leading-tight">
+                  <p className="font-display text-xl sm:text-2xl md:text-3xl font-semibold tracking-tight leading-tight">
                     Major investment in automated packaging, quality labs, and food-grade warehousing.
                   </p>
                 </div>
@@ -168,7 +171,7 @@ export default function AmrutSanjivani() {
                 <Leaf size={12} />
                 Product Showcase
               </p>
-              <h2 className="font-display text-4xl md:text-5xl font-semibold text-neutral-dark tracking-tight leading-[1.08] max-w-2xl">
+              <h2 className="font-display text-3xl sm:text-4xl md:text-5xl font-semibold text-neutral-dark tracking-tight leading-[1.08] max-w-2xl">
                 From the <span className="text-harvest-gold">dining table</span> back to the field.
               </h2>
             </div>
@@ -181,7 +184,7 @@ export default function AmrutSanjivani() {
             </Link>
           </div>
 
-          <div className="grid md:grid-cols-3 gap-5 md:gap-7">
+          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5 md:gap-7">
             {productShowcase.map((p, i) => (
               <motion.article
                 key={p.name}
@@ -192,8 +195,9 @@ export default function AmrutSanjivani() {
                 className="group relative bg-white rounded-[32px] border border-neutral-dark/6 overflow-hidden hover:shadow-[0_24px_60px_-24px_rgba(198,142,23,0.3)] hover:border-harvest-gold/25 transition-all"
               >
                 <div className="aspect-[4/3] overflow-hidden bg-neutral-cream">
-                  <img
+                  <Img
                     src={p.img}
+                    sizes="(min-width: 1024px) 400px, (min-width: 640px) 50vw, 92vw"
                     alt={p.name}
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-[1100ms]"
                   />
@@ -227,7 +231,7 @@ export default function AmrutSanjivani() {
 
       <section className="relative py-20 md:py-28">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="relative rounded-[40px] md:rounded-[48px] overflow-hidden bg-gradient-to-br from-cane-green via-cane-green-dark to-earth-brown-dark text-neutral-light p-8 md:p-14 lg:p-18">
+          <div className="relative rounded-[28px] sm:rounded-[40px] md:rounded-[48px] overflow-hidden bg-gradient-to-br from-cane-green via-cane-green-dark to-earth-brown-dark text-neutral-light p-6 sm:p-8 md:p-14 lg:p-18">
             <div
               aria-hidden
               className="absolute -top-20 -right-20 w-[420px] h-[420px] rounded-full bg-harvest-gold/20 blur-3xl"
@@ -237,7 +241,7 @@ export default function AmrutSanjivani() {
               <p className="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-white/10 border border-white/15 text-[11px] font-semibold uppercase tracking-[0.2em] mb-6">
                 Become a Partner
               </p>
-              <h2 className="font-display text-4xl md:text-5xl lg:text-6xl font-semibold leading-[1.05] tracking-tight">
+              <h2 className="font-display text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-semibold leading-[1.08] sm:leading-[1.05] tracking-tight">
                 Stock Amrut Sanjivani. Share the cooperative's promise.
               </h2>
               <p className="mt-5 text-sm md:text-base text-white/80 leading-relaxed max-w-xl">
@@ -245,7 +249,7 @@ export default function AmrutSanjivani() {
                 network. Attractive margins, 12-month consistent supply, dedicated merchandising support.
               </p>
             </div>
-            <div className="lg:col-span-2 md:pl-6 space-y-3.5">
+            <div className="lg:col-span-2 lg:pl-6 space-y-3.5">
               <div className="rounded-[24px] bg-white/[0.07] border border-white/10 backdrop-blur p-5">
                 <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-white/55 mb-2">
                   What you get
@@ -264,7 +268,7 @@ export default function AmrutSanjivani() {
                   ))}
                 </ul>
               </div>
-              <div className="grid grid-cols-2 gap-3">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                 <Link
                   to="/contact"
                   className="group inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-full bg-harvest-gold hover:bg-harvest-gold-light text-neutral-dark text-sm font-semibold transition-colors"

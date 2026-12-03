@@ -1,6 +1,7 @@
 import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
 import { ArrowLeft, Home, Sprout, Search } from "lucide-react";
+import Img from "../components/Img";
 import SEO from "../components/SEO";
 
 export default function NotFound() {
@@ -14,7 +15,7 @@ export default function NotFound() {
           className="absolute inset-0 bg-cover bg-center opacity-30"
           style={{
             backgroundImage:
-              "url('https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=aerial%20shot%20of%20endless%20rows%20of%20lush%20sugarcane%20field%20green%20waves%20soft%20diffused%20afternoon%20light%20serene%20agriculture%20background&image_size=landscape_16_9')"
+              "image-set(url('/images/hero-sustainability-1024.webp') 1x, url('/images/hero-sustainability-1600.webp') 2x)"
           }}
         />
         <div
@@ -52,7 +53,7 @@ export default function NotFound() {
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ delay: 0.25, duration: 0.7 }}
-                className="font-display text-6xl md:text-7xl lg:text-8xl font-semibold text-neutral-dark tracking-tight leading-[0.95]"
+                className="font-display text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-semibold text-neutral-dark tracking-tight leading-[0.95]"
               >
                 This page isn't part of our <span className="text-cane-green-dark">harvest</span>.
               </motion.h1>
@@ -129,8 +130,10 @@ export default function NotFound() {
               className="lg:col-span-2 relative"
             >
               <div className="relative rounded-[32px] overflow-hidden aspect-[4/5] border border-cane-green/10 shadow-[0_30px_80px_-30px_rgba(46,125,50,0.25)]">
-                <img
-                  src="https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=curious%20indian%20farmer%20with%20white%20turban%20looking%20up%20at%20tall%20sugarcane%20stalks%20puzzled%20amused%20expression%20golden%20hour%20light%20photojournalism%20warm%20tones&image_size=portrait_4_3"
+                <Img
+                  src="/images/hero-amrut-sanjivani.webp"
+                  sizes="(min-width: 1024px) 40vw, 92vw"
+                  style={{ objectPosition: "16% center" }}
                   alt="Farmer looking up at tall cane"
                   className="w-full h-full object-cover"
                 />

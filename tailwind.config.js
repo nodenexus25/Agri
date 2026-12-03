@@ -39,6 +39,13 @@ export default {
           '50%': { transform: 'translateY(-10px)' }
         }
       },
+      // spacing steps used across the site that Tailwind doesn't ship by default
+      spacing: {
+        '4.5': '1.125rem',
+        '13': '3.25rem',
+        '15': '3.75rem',
+        '18': '4.5rem'
+      },
       backdropBlur: {
         xs: '2px'
       }

@@ -3,14 +3,14 @@ export const leadership = [
     name: "Shri. Bipindada Shankarrao Kolhe",
     role: "Group President & Managing Director",
     bio: "Carrying forward the founding vision, Shri. Bipindada Kolhe has guided the Sanjivani Group through decades of balanced growth — strengthening the farmer-first ethos while expanding into ethanol, renewable energy, and specialty chemicals. A former Cabinet Minister, his leadership rests on two principles: respect for the tiller, and investment in tomorrow's technology.",
-    photo: "/Kolhe_Bipindada_Photo_2-scaled-removebg-preview.png",
+    photo: "/images/leader-bipindada-kolhe.webp",
     values: ["Cooperative Governance", "Farmer Welfare", "Sustainable Industrialization"]
   },
   {
     name: "Shri. Vivek Bipindada Kolhe",
     role: "Chairman — Agriculture Division",
     bio: "At the helm of day-to-day operations, Shri. Vivek Kolhe brings a modern management lens to the cooperative's legacy. He leads the mill modernization programme, drone spraying initiative, and Juice-to-Ethanol expansion — so every farmer gets better seeds, better advice, and a better price per ton.",
-    photo: "/vivek-sir.avif",
+    photo: "/images/leader-vivek-kolhe.webp",
     values: ["Tech-led Agriculture", "Circular Economy", "Youth in Farming"]
   }
 ];
@@ -27,6 +27,6 @@ export const foundingStory = {
   founder: {
     name: "Late Hon. Shri. Shankar Rao Genuji Kolhe Saheb",
     epithet: "Sahakar Maharshi — Architect of the Cooperative",
-    photo: "/Late Hon. Shri. Shankar Rao Genuji Kolhe Saheb.png"
+    photo: "/images/founder-shankar-rao-kolhe.webp"
   }
 };

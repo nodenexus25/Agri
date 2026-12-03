@@ -1,0 +1,290 @@
+{
+  "/images/home-1.webp": {
+    "w": 1673,
+    "h": 940,
+    "widths": [
+      640,
+      1024,
+      1600,
+      1673
+    ]
+  },
+  "/images/home-2.webp": {
+    "w": 1672,
+    "h": 941,
+    "widths": [
+      640,
+      1024,
+      1600,
+      1672
+    ]
+  },
+  "/images/home-3.webp": {
+    "w": 1672,
+    "h": 941,
+    "widths": [
+      640,
+      1024,
+      1600,
+      1672
+    ]
+  },
+  "/images/hero-our-story.webp": {
+    "w": 1920,
+    "h": 793,
+    "widths": [
+      640,
+      1024,
+      1600,
+      1920
+    ]
+  },
+  "/images/hero-products.webp": {
+    "w": 1898,
+    "h": 829,
+    "widths": [
+      640,
+      1024,
+      1600,
+      1898
+    ]
+  },
+  "/images/hero-amrut-sanjivani.webp": {
+    "w": 1900,
+    "h": 828,
+    "widths": [
+      640,
+      1024,
+      1600,
+      1900
+    ]
+  },
+  "/images/hero-sustainability.webp": {
+    "w": 1678,
+    "h": 937,
+    "widths": [
+      640,
+      1024,
+      1600,
+      1678
+    ]
+  },
+  "/images/hero-contact.webp": {
+    "w": 1536,
+    "h": 646,
+    "widths": [
+      640,
+      1024,
+      1536
+    ]
+  },
+  "/images/farmer-support.webp": {
+    "w": 1899,
+    "h": 828,
+    "widths": [
+      640,
+      1024,
+      1600,
+      1899
+    ]
+  },
+  "/images/factory.webp": {
+    "w": 1920,
+    "h": 1277,
+    "widths": [
+      640,
+      1024,
+      1600,
+      1920
+    ]
+  },
+  "/images/circular-model.webp": {
+    "w": 1536,
+    "h": 1024,
+    "widths": [
+      640,
+      1024,
+      1536
+    ]
+  },
+  "/images/founder-shankar-rao-kolhe.webp": {
+    "w": 902,
+    "h": 1212,
+    "widths": [
+      480,
+      902
+    ]
+  },
+  "/images/leader-bipindada-kolhe.webp": {
+    "w": 416,
+    "h": 600,
+    "widths": [
+      416
+    ]
+  },
+  "/images/leader-vivek-kolhe.webp": {
+    "w": 472,
+    "h": 589,
+    "widths": [
+      472
+    ]
+  },
+  "/images/logo-sanjivani-group.webp": {
+    "w": 320,
+    "h": 215,
+    "widths": [
+      160,
+      320
+    ]
+  },
+  "/images/amrut-1.webp": {
+    "w": 483,
+    "h": 342,
+    "widths": [
+      483
+    ]
+  },
+  "/images/amrut-2.webp": {
+    "w": 485,
+    "h": 344,
+    "widths": [
+      485
+    ]
+  },
+  "/images/amrut-3.webp": {
+    "w": 481,
+    "h": 347,
+    "widths": [
+      481
+    ]
+  },
+  "/images/command-area-1.webp": {
+    "w": 753,
+    "h": 297,
+    "widths": [
+      753
+    ]
+  },
+  "/images/command-area-2.webp": {
+    "w": 386,
+    "h": 345,
+    "widths": [
+      386
+    ]
+  },
+  "/images/command-area-3.webp": {
+    "w": 345,
+    "h": 168,
+    "widths": [
+      345
+    ]
+  },
+  "/images/command-area-4.webp": {
+    "w": 346,
+    "h": 167,
+    "widths": [
+      346
+    ]
+  },
+  "/images/prod-1.webp": {
+    "w": 287,
+    "h": 107,
+    "widths": [
+      287
+    ]
+  },
+  "/images/prod-2.webp": {
+    "w": 271,
+    "h": 104,
+    "widths": [
+      271
+    ]
+  },
+  "/images/prod-3.webp": {
+    "w": 267,
+    "h": 103,
+    "widths": [
+      267
+    ]
+  },
+  "/images/prod-4.webp": {
+    "w": 262,
+    "h": 104,
+    "widths": [
+      262
+    ]
+  },
+  "/images/prod-5.webp": {
+    "w": 285,
+    "h": 103,
+    "widths": [
+      285
+    ]
+  },
+  "/images/timeline-1.webp": {
+    "w": 587,
+    "h": 276,
+    "widths": [
+      587
+    ]
+  },
+  "/images/timeline-2.webp": {
+    "w": 579,
+    "h": 274,
+    "widths": [
+      579
+    ]
+  },
+  "/images/timeline-3.webp": {
+    "w": 579,
+    "h": 269,
+    "widths": [
+      579
+    ]
+  },
+  "/images/timeline-4.webp": {
+    "w": 578,
+    "h": 262,
+    "widths": [
+      578
+    ]
+  },
+  "/images/timeline-5.webp": {
+    "w": 581,
+    "h": 273,
+    "widths": [
+      581
+    ]
+  },
+  "/images/timeline-6.webp": {
+    "w": 585,
+    "h": 272,
+    "widths": [
+      585
+    ]
+  },
+  "/images/farmer-family.webp": {
+    "w": 912,
+    "h": 1216,
+    "widths": [
+      480,
+      912
+    ]
+  },
+  "/images/factory-interior.webp": {
+    "w": 960,
+    "h": 960,
+    "widths": [
+      480,
+      960
+    ]
+  },
+  "/images/quality-lab.webp": {
+    "w": 960,
+    "h": 960,
+    "widths": [
+      480,
+      960
+    ]
+  }
+}

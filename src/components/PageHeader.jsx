@@ -2,6 +2,7 @@ import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { ArrowLeft } from "lucide-react";
 import { Link } from "react-router-dom";
+import { imgProps } from "./Img";
 
 export default function PageHeader({
   eyebrow,
@@ -9,8 +10,10 @@ export default function PageHeader({
   lead,
   breadcrumb,
   backgroundImage,
-  heightClass = "min-h-[58vh] md:min-h-[64vh]",
-  tone = "cane"
+  heightClass = "min-h-[60svh] md:min-h-[64vh] lg:min-h-[70vh]",
+  tone = "cane",
+  // focal point used when the banner is cropped on narrow/portrait screens
+  objectPosition = "center"
 }) {
   const toneBg =
     tone === "cane"
@@ -28,10 +31,11 @@ export default function PageHeader({
     <section className={`relative ${heightClass} flex items-end overflow-hidden`}>
       {imageSrc && (
         <img
-          src={imageSrc}
+          {...imgProps(imageSrc, { priority: true })}
           alt=""
           aria-hidden
-          className="absolute inset-0 w-full h-full object-cover object-center"
+          className="absolute inset-0 w-full h-full object-cover"
+          style={{ objectPosition }}
           onError={(e) => {
             e.currentTarget.style.display = "none";
           }}
@@ -45,8 +49,10 @@ export default function PageHeader({
         aria-hidden
         className="absolute inset-0 bg-gradient-to-t from-neutral-dark/40 via-transparent to-transparent"
       />
+      {/* on narrow screens the copy covers most of the (often bright) photo — darken for legibility */}
+      <div aria-hidden className="absolute inset-0 bg-neutral-dark/45 sm:bg-neutral-dark/25 md:hidden" />
 
-      <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full pb-14 md:pb-20 pt-40 md:pt-44">
+      <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full pb-12 sm:pb-14 md:pb-20 pt-28 sm:pt-36 md:pt-44">
         <motion.div
           initial={{ opacity: 0, y: 24 }}
           animate={{ opacity: 1, y: 0 }}
@@ -70,7 +76,7 @@ export default function PageHeader({
             </p>
           )}
 
-          <h1 className="font-display text-4xl md:text-6xl lg:text-7xl font-semibold text-neutral-light leading-[1.05] tracking-tight">
+          <h1 className="font-display text-[2rem] leading-[1.1] sm:text-5xl md:text-6xl lg:text-7xl font-semibold text-neutral-light sm:leading-[1.05] tracking-tight break-words">
             {title}
           </h1>
 
@@ -79,7 +85,7 @@ export default function PageHeader({
               initial={{ opacity: 0, y: 12 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.2, duration: 0.6 }}
-              className="mt-6 text-base md:text-xl text-neutral-light/85 leading-relaxed max-w-2xl"
+              className="mt-5 sm:mt-6 text-[15px] sm:text-lg md:text-xl text-neutral-light/85 leading-relaxed max-w-2xl"
             >
               {lead}
             </motion.p>
@@ -97,7 +103,7 @@ export function CarouselPageHeader({
   breadcrumb,
   slides,
   interval = 3500,
-  heightClass = "min-h-screen",
+  heightClass = "min-h-[100svh]",
   tone = "cane"
 }) {
   const [index, setIndex] = useState(0);
@@ -124,7 +130,7 @@ export function CarouselPageHeader({
             i === index && (
               <motion.img
                 key={i}
-                src={src}
+                {...imgProps(src, { priority: i === 0 })}
                 alt=""
                 aria-hidden
                 initial={{ opacity: 0 }}
@@ -166,7 +172,7 @@ export function CarouselPageHeader({
         </div>
       )}
 
-      <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full pb-24 md:pb-32 pt-48 md:pt-56 z-10">
+      <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full pb-20 sm:pb-24 md:pb-32 pt-32 sm:pt-48 md:pt-56 z-10">
         <motion.div
           initial={{ opacity: 0, y: 32 }}
           animate={{ opacity: 1, y: 0 }}
@@ -185,7 +191,7 @@ export function CarouselPageHeader({
 
           {eyebrow}
 
-          <h1 className="font-display text-4xl md:text-6xl lg:text-7xl font-semibold text-neutral-light leading-[1.05] tracking-tight">
+          <h1 className="font-display text-[2rem] leading-[1.1] sm:text-5xl md:text-6xl lg:text-7xl font-semibold text-neutral-light sm:leading-[1.05] tracking-tight break-words">
             {title}
           </h1>
 

@@ -62,9 +62,9 @@ export default function Footer() {
         className="absolute -bottom-48 -left-20 w-[420px] h-[420px] rounded-full bg-harvest-gold/10 blur-3xl"
       />
 
-      <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-20 pb-10">
-        <div className="grid lg:grid-cols-5 gap-12">
-          <div className="lg:col-span-2 space-y-6">
+      <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 md:pt-20 pb-10">
+        <div className="grid sm:grid-cols-3 lg:grid-cols-5 gap-10 lg:gap-12">
+          <div className="sm:col-span-3 lg:col-span-2 space-y-6">
             <Link to="/" className="inline-flex items-center gap-2.5 group">
               <span className="w-10 h-10 rounded-full flex items-center justify-center overflow-hidden bg-white/95 ring-1 ring-white/20 shrink-0">
                 <span className="font-display text-lg font-semibold text-cane-green-dark tracking-tight">
@@ -99,7 +99,7 @@ export default function Footer() {
               </div>
               <div className="flex items-center gap-3 text-sm">
                 <Mail size={16} className="text-cane-green-light shrink-0" />
-                <span className="text-white/70">{contactInfo.factory.email[0]}</span>
+                <span className="text-white/70 break-all">{contactInfo.factory.email[0]}</span>
               </div>
             </div>
 
@@ -142,7 +142,7 @@ export default function Footer() {
           ))}
         </div>
 
-        <div className="mt-20 border-t border-white/10">
+        <div className="mt-14 md:mt-20 border-t border-white/10">
           <div className="py-10">
             <div className="max-w-3xl mx-auto text-center space-y-5">
               <p className="text-[11px] font-semibold uppercase tracking-[0.22em] text-harvest-gold">
@@ -195,7 +195,7 @@ export default function Footer() {
           </div>
         </div>
 
-        <div className="pt-8 border-t border-white/10 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-white/50">
+        <div className="pt-8 border-t border-white/10 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-white/50 text-center md:text-left">
           <p>
             © {new Date().getFullYear()} Sanjivani Group of Industries — Agriculture Division.
             All rights reserved.

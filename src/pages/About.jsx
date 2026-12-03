@@ -11,10 +11,11 @@ import SEO from "../components/SEO";
 import PageHeader from "../components/PageHeader";
 import Timeline from "../components/Timeline";
 import AnimatedCounter from "../components/AnimatedCounter";
+import Img from "../components/Img";
 import { timeline } from "../data/timeline";
 import { leadership, foundingStory } from "../data/leadership";
 
-const heroImage = "/our story.png";
+const heroImage = "/images/hero-our-story.webp";
 
 export default function About() {
   return (
@@ -31,6 +32,7 @@ export default function About() {
         title="Six decades of growing together."
         lead="From a small village mill to a diversified group — our greatest asset remains the thousands of farmer families who own it."
         backgroundImage={heroImage}
+        objectPosition="70% center"
       />
 
       <section className="relative py-20 md:py-28">
@@ -43,9 +45,10 @@ export default function About() {
               transition={{ duration: 0.6 }}
               className="lg:col-span-4 lg:sticky lg:top-32"
             >
-              <div className="relative rounded-[32px] overflow-hidden aspect-[4/5]">
-                <img
+              <div className="relative rounded-[28px] sm:rounded-[32px] overflow-hidden aspect-[4/5] max-w-md mx-auto lg:max-w-none">
+                <Img
                   src={foundingStory.founder.photo}
+                  sizes="(min-width: 1024px) 30vw, (min-width: 640px) 448px, 90vw"
                   alt={foundingStory.founder.name}
                   className="w-full h-full object-cover"
                 />
@@ -59,7 +62,7 @@ export default function About() {
                 </div>
               </div>
 
-              <div className="mt-6 grid grid-cols-3 gap-3">
+              <div className="mt-6 grid grid-cols-3 gap-2 sm:gap-3 max-w-md mx-auto lg:max-w-none">
                 <StatChip Icon={Calendar} label="Est." value="1960" />
                 <StatChip Icon={Users} label="Farmers" value="Community" />
                 <StatChip Icon={Building2} label="Status" value="Co-op" />
@@ -77,7 +80,7 @@ export default function About() {
                 <span className="h-px w-7 bg-cane-green-dark/60" />
                 {foundingStory.title}
               </p>
-              <h2 className="font-display text-4xl md:text-5xl lg:text-6xl font-semibold text-neutral-dark tracking-tight leading-[1.02]">
+              <h2 className="font-display text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-semibold text-neutral-dark tracking-tight leading-[1.08] sm:leading-[1.02]">
                 {foundingStory.subtitle}
               </h2>
               <div className="space-y-5 md:space-y-6">
@@ -108,7 +111,7 @@ export default function About() {
               <Award size={12} />
               Milestones
             </p>
-            <h2 className="font-display text-4xl md:text-5xl font-semibold text-neutral-dark tracking-tight leading-[1.08]">
+            <h2 className="font-display text-3xl sm:text-4xl md:text-5xl font-semibold text-neutral-dark tracking-tight leading-[1.08]">
               From a shared dream to a <span className="text-cane-green-dark">shared legacy</span>.
             </h2>
             <p className="mt-5 text-[15px] md:text-base text-neutral-dark/70 leading-relaxed">
@@ -129,7 +132,7 @@ export default function About() {
                 <Users size={12} />
                 Leadership
               </p>
-              <h2 className="font-display text-4xl md:text-5xl font-semibold text-neutral-dark tracking-tight leading-[1.08] max-w-2xl">
+              <h2 className="font-display text-3xl sm:text-4xl md:text-5xl font-semibold text-neutral-dark tracking-tight leading-[1.08] max-w-2xl">
                 Stewards of the cooperative's <span className="text-harvest-gold">second inning</span>.
               </h2>
             </div>
@@ -147,16 +150,17 @@ export default function About() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: i * 0.12, duration: 0.65, ease: [0.22, 1, 0.36, 1] }}
-                className="group relative bg-white rounded-[36px] md:rounded-[40px] border border-neutral-dark/6 p-7 md:p-9 overflow-hidden"
+                className="group relative bg-white rounded-[28px] sm:rounded-[36px] md:rounded-[40px] border border-neutral-dark/6 p-5 sm:p-7 md:p-9 overflow-hidden"
               >
                 <div
                   aria-hidden
                   className="absolute -top-28 -right-28 w-72 h-72 rounded-full bg-cane-green/[0.07] group-hover:bg-cane-green/[0.11] transition-colors"
                 />
-                <div className="relative flex flex-col md:flex-row gap-7 md:gap-8">
-                  <div className="w-full md:w-44 shrink-0 aspect-[4/5] md:aspect-auto md:h-56 rounded-[28px] overflow-hidden border border-neutral-dark/8 bg-neutral-light">
-                    <img
+                <div className="relative flex flex-col sm:flex-row md:flex-col xl:flex-row gap-6 md:gap-8">
+                  <div className="w-full max-w-[260px] sm:w-40 md:w-44 md:max-w-none shrink-0 aspect-[4/5] rounded-[22px] sm:rounded-[28px] overflow-hidden border border-neutral-dark/8 bg-neutral-light">
+                    <Img
                       src={l.photo}
+                      sizes="(min-width: 640px) 176px, 260px"
                       alt={l.name}
                       className="w-full h-full object-cover"
                     />
@@ -165,7 +169,7 @@ export default function About() {
                     <p className="text-[11px] font-semibold uppercase tracking-[0.18em] text-cane-green-dark mb-2">
                       {l.role}
                     </p>
-                    <h3 className="font-display text-2xl md:text-3xl lg:text-4xl font-semibold text-neutral-dark leading-tight tracking-tight">
+                    <h3 className="font-display text-2xl md:text-3xl lg:text-4xl font-semibold text-neutral-dark leading-tight tracking-tight break-words">
                       {l.name}
                     </h3>
                     <p className="mt-5 text-[14px] md:text-[15px] text-neutral-dark/72 leading-[1.8]">
@@ -193,13 +197,13 @@ export default function About() {
 
       <section className="relative py-20 md:py-28">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="relative rounded-[40px] md:rounded-[48px] overflow-hidden bg-gradient-to-br from-cane-green-dark via-cane-green to-cane-green-dark text-neutral-light p-8 md:p-14 lg:p-18">
+          <div className="relative rounded-[28px] sm:rounded-[40px] md:rounded-[48px] overflow-hidden bg-gradient-to-br from-cane-green-dark via-cane-green to-cane-green-dark text-neutral-light p-6 sm:p-8 md:p-14 lg:p-18">
             <div
               aria-hidden
               className="absolute -top-20 -right-24 w-[420px] h-[420px] rounded-full bg-harvest-gold/20 blur-3xl"
             />
-            <div className="relative grid md:grid-cols-5 gap-10 items-center">
-              <div className="md:col-span-3">
+            <div className="relative grid lg:grid-cols-5 gap-10 items-center">
+              <div className="lg:col-span-3">
                 <p className="inline-flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.2em] text-harvest-gold mb-5">
                   Part of Sanjivani Group of Industries
                 </p>
@@ -212,7 +216,7 @@ export default function About() {
                   full value chain so more rupees return to the farm.
                 </p>
               </div>
-              <div className="md:col-span-2 md:pl-6">
+              <div className="lg:col-span-2 lg:pl-6">
                 <div className="rounded-[28px] bg-white/[0.07] border border-white/10 backdrop-blur p-6 space-y-3.5">
                   {[
                     { label: "Agriculture Division", detail: "Sugar · Molasses · Bagasse · Press Mud" },
@@ -260,10 +264,10 @@ export default function About() {
 
 function StatChip({ Icon, label, value }) {
   return (
-    <div className="rounded-2xl bg-neutral-light border border-neutral-dark/6 p-4 text-center">
+    <div className="min-w-0 rounded-2xl bg-neutral-light border border-neutral-dark/6 px-2 py-3 sm:p-4 text-center">
       <Icon size={16} className="mx-auto text-cane-green-dark mb-1.5" />
-      <p className="font-display text-lg font-semibold text-neutral-dark leading-none">{value}</p>
-      <p className="mt-1 text-[10px] uppercase tracking-[0.16em] text-neutral-mid">{label}</p>
+      <p className="font-display text-[15px] sm:text-lg font-semibold text-neutral-dark leading-none break-words">{value}</p>
+      <p className="mt-1 text-[10px] uppercase tracking-[0.12em] sm:tracking-[0.16em] text-neutral-mid">{label}</p>
     </div>
   );
 }

@@ -12,9 +12,10 @@ import {
 import SEO from "../components/SEO";
 import PageHeader from "../components/PageHeader";
 import ByProductCard from "../components/ByProductCard";
+import Img from "../components/Img";
 import { mainProduct, byProducts } from "../data/products";
 
-const heroImage = "/products.png";
+const heroImage = "/images/hero-products.webp";
 
 export default function Products() {
   return (
@@ -32,6 +33,7 @@ export default function Products() {
         lead="One ton of sugarcane enters. Five value streams leave — food-grade sugar, ethanol, bio-power, paper-grade bagasse, and organic manure."
         backgroundImage={heroImage}
         tone="harvest"
+        objectPosition="60% center"
       />
 
       <section className="relative py-20 md:py-28">
@@ -42,14 +44,14 @@ export default function Products() {
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true, margin: "-60px" }}
               transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
-              className="lg:col-span-3 relative rounded-[36px] md:rounded-[44px] overflow-hidden aspect-[5/4] md:aspect-[16/10] border border-neutral-dark/6 bg-neutral-cream"
+              className="lg:col-span-3 relative rounded-[28px] sm:rounded-[36px] md:rounded-[44px] overflow-hidden aspect-[5/4] md:aspect-[16/10] border border-neutral-dark/6 bg-neutral-cream"
             >
-              <img
+              <Img
                 src={mainProduct.image}
                 alt="Refined Sugar range — white, raw, brown"
                 className="w-full h-full object-cover object-center"
               />
-              <div className="absolute top-5 left-5 flex flex-wrap gap-2">
+              <div className="absolute top-3 left-3 right-3 sm:top-5 sm:left-5 sm:right-5 flex flex-wrap gap-2">
                 <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white/90 backdrop-blur border border-white/50 text-[11px] font-semibold uppercase tracking-[0.16em] text-cane-green-dark">
                   <Award size={11} />
                   Food Grade · FSSAI
@@ -58,11 +60,11 @@ export default function Products() {
                   ICUMSA-45
                 </span>
               </div>
-              <div className="absolute bottom-5 right-5 rounded-2xl bg-white/95 backdrop-blur px-4 py-3 border border-white shadow-[0_20px_40px_-24px_rgba(0,0,0,0.2)]">
+              <div className="absolute bottom-3 right-3 sm:bottom-5 sm:right-5 rounded-xl sm:rounded-2xl bg-white/95 backdrop-blur px-3 py-2 sm:px-4 sm:py-3 border border-white shadow-[0_20px_40px_-24px_rgba(0,0,0,0.2)]">
                 <p className="text-[11px] font-semibold uppercase tracking-[0.18em] text-neutral-mid">
                   Dispatch
                 </p>
-                <p className="mt-0.5 font-display text-xl md:text-2xl font-semibold text-neutral-dark">
+                <p className="mt-0.5 font-display text-base sm:text-xl md:text-2xl font-semibold text-neutral-dark">
                   Season-Long Capacity
                 </p>
               </div>
@@ -79,7 +81,7 @@ export default function Products() {
                 <Sparkles size={12} />
                 Main Product
               </p>
-              <h2 className="font-display text-4xl md:text-5xl font-semibold text-neutral-dark tracking-tight leading-[1.05]">
+              <h2 className="font-display text-3xl sm:text-4xl md:text-5xl font-semibold text-neutral-dark tracking-tight leading-[1.05]">
                 {mainProduct.name}.
               </h2>
               <p className="mt-5 text-[15px] md:text-base text-neutral-dark/75 leading-relaxed">
@@ -114,25 +116,25 @@ export default function Products() {
 
                 <div className="grid grid-cols-2 gap-3">
                   <figure className="relative overflow-hidden rounded-[22px] border border-neutral-dark/6 bg-neutral-cream aspect-[4/3]">
-                    <img
-                      src="/amrut/1.png"
+                    <Img
+                      src="/images/amrut-1.webp"
                       alt="White Crystal Sugar — fine, pure, glossy crystals"
                       className="w-full h-full object-cover"
                     />
-                    <figcaption className="absolute bottom-3 left-3 right-3 rounded-xl bg-white/90 backdrop-blur px-3 py-1.5">
-                      <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-cane-green-dark">
+                    <figcaption className="absolute bottom-2 left-2 right-2 sm:bottom-3 sm:left-3 sm:right-3 rounded-lg sm:rounded-xl bg-white/90 backdrop-blur px-2 py-1 sm:px-3 sm:py-1.5">
+                      <p className="text-[10px] sm:text-[11px] font-semibold uppercase tracking-[0.1em] sm:tracking-[0.14em] text-cane-green-dark truncate">
                         White Crystal
                       </p>
                     </figcaption>
                   </figure>
                   <figure className="relative overflow-hidden rounded-[22px] border border-neutral-dark/6 bg-neutral-cream aspect-[4/3]">
-                    <img
-                      src="/amrut/2.png"
+                    <Img
+                      src="/images/amrut-2.webp"
                       alt="Natural Brown Sugar — unrefined for chai and laddoos"
                       className="w-full h-full object-cover"
                     />
-                    <figcaption className="absolute bottom-3 left-3 right-3 rounded-xl bg-white/90 backdrop-blur px-3 py-1.5">
-                      <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-harvest-gold-dark">
+                    <figcaption className="absolute bottom-2 left-2 right-2 sm:bottom-3 sm:left-3 sm:right-3 rounded-lg sm:rounded-xl bg-white/90 backdrop-blur px-2 py-1 sm:px-3 sm:py-1.5">
+                      <p className="text-[10px] sm:text-[11px] font-semibold uppercase tracking-[0.1em] sm:tracking-[0.14em] text-harvest-gold-dark truncate">
                         Natural Brown
                       </p>
                     </figcaption>
@@ -151,7 +153,7 @@ export default function Products() {
                       className="flex items-center justify-between gap-4 pb-3 border-b border-neutral-dark/5 last:border-0 last:pb-0"
                     >
                       <dt className="text-sm text-neutral-dark/70">{k}</dt>
-                      <dd className="text-sm font-semibold text-neutral-dark tabular-nums text-right">
+                      <dd className="text-sm font-semibold text-neutral-dark tabular-nums text-right min-w-0 break-words">
                         {v}
                       </dd>
                     </div>
@@ -178,7 +180,7 @@ export default function Products() {
             </motion.div>
           </div>
 
-          <div className="mt-14 md:mt-16 grid md:grid-cols-3 gap-4 md:gap-5">
+          <div className="mt-14 md:mt-16 grid sm:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-5">
             {mainProduct.industries.map((ind, i) => (
               <motion.div
                 key={ind}
@@ -213,7 +215,7 @@ export default function Products() {
                 <span className="h-px w-7 bg-cane-green-dark/60" />
                 By-products
               </p>
-              <h2 className="font-display text-4xl md:text-5xl font-semibold text-neutral-dark tracking-tight leading-[1.08] max-w-2xl">
+              <h2 className="font-display text-3xl sm:text-4xl md:text-5xl font-semibold text-neutral-dark tracking-tight leading-[1.08] max-w-2xl">
                 Everything produced, <span className="text-harvest-gold">nothing discarded</span>.
               </h2>
             </div>
@@ -233,14 +235,14 @@ export default function Products() {
 
       <section className="relative py-20 md:py-28">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="relative rounded-[40px] md:rounded-[48px] overflow-hidden p-8 md:p-14 lg:p-18" style={{ backgroundColor: "#F8F7F2" }}>
+          <div className="relative rounded-[28px] sm:rounded-[40px] md:rounded-[48px] overflow-hidden p-6 sm:p-8 md:p-14 lg:p-18" style={{ backgroundColor: "#F8F7F2" }}>
             <div className="relative grid lg:grid-cols-12 gap-8 lg:gap-10 items-start">
               <div className="lg:col-span-5 space-y-6">
                 <p className="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-cane-green-dark/5 border border-cane-green-dark/10 text-[11px] font-semibold uppercase tracking-[0.2em] text-cane-green-dark">
                   <Candy size={13} />
                   Amrut Sanjivani · Field to Table
                 </p>
-                <h2 className="font-display text-4xl md:text-5xl font-semibold leading-[1.05] tracking-tight text-neutral-dark max-w-xl">
+                <h2 className="font-display text-3xl sm:text-4xl md:text-5xl font-semibold leading-[1.08] sm:leading-[1.05] tracking-tight text-neutral-dark max-w-xl">
                   From the same fields — refined sugar, brown sugar, and <span className="text-harvest-gold-dark">organic manure</span> back to the soil.
                 </h2>
                 <p className="text-sm md:text-[15px] text-neutral-dark/75 leading-relaxed max-w-lg">
@@ -282,43 +284,44 @@ export default function Products() {
               </div>
 
               <div className="lg:col-span-7">
-                <div className="grid grid-cols-6 grid-rows-6 gap-2.5 md:gap-3 h-[520px] md:h-[640px]">
-                  <figure className="col-span-6 row-span-3 relative overflow-hidden rounded-[26px]">
-                    <img
-                      src="/amrut/Factory.JPG"
+                <div className="grid grid-cols-6 grid-rows-6 gap-2 sm:gap-2.5 md:gap-3 h-[420px] sm:h-[520px] md:h-[640px]">
+                  <figure className="col-span-6 row-span-3 relative overflow-hidden rounded-[18px] sm:rounded-[26px]">
+                    <Img
+                      src="/images/factory.webp"
+                      sizes="(min-width: 1280px) 680px, (min-width: 1024px) 52vw, 90vw"
                       alt="Sanjivani Sahakari Sakhar Karkhana factory entrance"
                       className="w-full h-full object-cover object-center"
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-neutral-dark/55 via-neutral-dark/5 to-transparent" />
-                    <figcaption className="absolute bottom-4 left-4 md:bottom-5 md:left-5 right-4 md:right-5 flex items-end justify-between gap-4">
+                    <figcaption className="absolute bottom-3 left-3 sm:bottom-4 sm:left-4 md:bottom-5 md:left-5 right-3 sm:right-4 md:right-5 flex items-end justify-between gap-4">
                       <div className="text-neutral-light max-w-md">
                         <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-harvest-gold mb-1">
                           Sanjivani Sahakari Sakhar Karkhana
                         </p>
-                        <p className="font-display text-xl md:text-2xl font-semibold leading-tight">
+                        <p className="font-display text-base sm:text-xl md:text-2xl font-semibold leading-tight">
                           Cooperative factory gate — where every truck begins the loop.
                         </p>
                       </div>
                     </figcaption>
                   </figure>
 
-                  <figure className="col-span-3 row-span-3 overflow-hidden rounded-[26px]">
-                    <img
-                      src="/amrut/1.png"
+                  <figure className="col-span-3 row-span-3 overflow-hidden rounded-[18px] sm:rounded-[26px]">
+                    <Img
+                      src="/images/amrut-1.webp"
                       alt="White Crystal Sugar — pure, glossy crystals"
                       className="w-full h-full object-cover"
                     />
                   </figure>
-                  <figure className="col-span-3 row-span-2 overflow-hidden rounded-[26px]">
-                    <img
-                      src="/amrut/2.png"
+                  <figure className="col-span-3 row-span-2 overflow-hidden rounded-[18px] sm:rounded-[26px]">
+                    <Img
+                      src="/images/amrut-2.webp"
                       alt="Natural Brown Sugar — chai and laddoos"
                       className="w-full h-full object-cover"
                     />
                   </figure>
-                  <figure className="col-span-3 row-span-1 overflow-hidden rounded-[26px]">
-                    <img
-                      src="/amrut/3.png"
+                  <figure className="col-span-3 row-span-1 overflow-hidden rounded-[18px] sm:rounded-[26px]">
+                    <Img
+                      src="/images/amrut-3.webp"
                       alt="Organic manure composted from press mud — returned to fields"
                       className="w-full h-full object-cover"
                     />

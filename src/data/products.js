@@ -11,7 +11,7 @@ export const mainProduct = {
   },
   industries: ["Food & Beverage", "Bakery & Confectionery", "Pharmaceutical", "Export Markets", "Retail Consumer"],
   icon: "Candy",
-  image: "/prod/1.png"
+  image: "/images/prod-1.webp"
 };
 
 export const byProducts = [
@@ -21,7 +21,7 @@ export const byProducts = [
     description: "Rich in fermentable sugars — our C-grade molasses feeds the ethanol ecosystem and Sanjivani Chemical Division.",
     icon: "Droplet",
     industries: ["Ethanol Distilleries", "Animal Feed", "Distilleries & Rum", "Yeast Production"],
-    image: "/prod/2.png"
+    image: "/images/prod-2.webp"
   },
   {
     name: "Bagasse",
@@ -29,7 +29,7 @@ export const byProducts = [
     description: "Fibrous residue after crushing powers our boilers season-long — steam and electricity for the factory, surplus for nearby industries.",
     icon: "Wind",
     industries: ["Power Cogeneration", "Paper & Pulp", "Particle Board", "Biomass Energy"],
-    image: "/prod/3.png"
+    image: "/images/prod-3.webp"
   },
   {
     name: "Press Mud",
@@ -37,7 +37,7 @@ export const byProducts = [
     description: "Filter cake from juice clarification — composted into branded Sanjivani Organic Manure, closing the factory-to-farm loop.",
     icon: "Layers",
     industries: ["Organic Fertilizer", "Soil Amendment", "Compost Manufacturing", "Horticulture"],
-    image: "/prod/4.png"
+    image: "/images/prod-4.webp"
   },
   {
     name: "Ethanol",
@@ -45,6 +45,6 @@ export const byProducts = [
     description: "Produced from C-heavy molasses and direct juice — first cooperative in the region commissioned for Juice-to-Ethanol.",
     icon: "Flame",
     industries: ["Fuel Blending (OMCs)", "Chemical Division Sanitizers", "Industrial Solvents", "Distillery"],
-    image: "/prod/5.png"
+    image: "/images/prod-5.webp"
   }
 ];

@@ -15,8 +15,9 @@ import {
 import SEO from "../components/SEO";
 import PageHeader from "../components/PageHeader";
 import CircularEconomyDiagram from "../components/CircularEconomyDiagram";
+import Img from "../components/Img";
 
-const heroImage = "/Sustainability.png";
+const heroImage = "/images/hero-sustainability.webp";
 
 const impact = [
   {
@@ -68,6 +69,7 @@ export default function Sustainability() {
         title="We believe in responsible agriculture."
         lead="Converting every by-product into renewable energy and organic manure — minimizing waste, maximizing value, and ensuring a greener tomorrow for every village in our command area."
         backgroundImage={heroImage}
+        objectPosition="70% center"
       />
 
       <section id="circular" className="relative py-20 md:py-28">
@@ -83,7 +85,7 @@ export default function Sustainability() {
               <Award size={12} />
               Commitments & Outcomes
             </p>
-            <h2 className="font-display text-4xl md:text-5xl font-semibold text-neutral-dark tracking-tight leading-[1.08]">
+            <h2 className="font-display text-3xl sm:text-4xl md:text-5xl font-semibold text-neutral-dark tracking-tight leading-[1.08]">
               Four pillars. <span className="text-harvest-gold">Real outcomes.</span>
             </h2>
             <p className="mt-5 text-[15px] md:text-base text-neutral-dark/70 leading-relaxed">
@@ -100,7 +102,7 @@ export default function Sustainability() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: i * 0.1, duration: 0.65, ease: [0.22, 1, 0.36, 1] }}
-                className="group relative bg-white rounded-[32px] md:rounded-[36px] border border-neutral-dark/6 p-6 md:p-8 overflow-hidden"
+                className="group relative bg-white rounded-[28px] md:rounded-[36px] border border-neutral-dark/6 p-5 sm:p-6 md:p-8 overflow-hidden"
               >
                 <div
                   aria-hidden
@@ -108,10 +110,10 @@ export default function Sustainability() {
                 />
                 <div className="relative">
                   <div className="flex items-start justify-between gap-4 mb-6">
-                    <span className="w-14 h-14 md:w-15 md:h-15 rounded-2xl bg-gradient-to-br from-cane-green/15 to-cane-green/5 text-cane-green-dark flex items-center justify-center border border-cane-green/15">
+                    <span className="w-12 h-12 sm:w-14 sm:h-14 md:w-15 md:h-15 shrink-0 rounded-2xl bg-gradient-to-br from-cane-green/15 to-cane-green/5 text-cane-green-dark flex items-center justify-center border border-cane-green/15">
                       <card.Icon size={24} strokeWidth={2} />
                     </span>
-                    <p className="font-display text-3xl md:text-4xl font-semibold text-neutral-dark tracking-tight text-right leading-none">
+                    <p className="font-display text-2xl sm:text-3xl md:text-4xl font-semibold text-neutral-dark tracking-tight text-right leading-tight sm:leading-none min-w-0">
                       {card.metric}
                     </p>
                   </div>
@@ -155,7 +157,7 @@ export default function Sustainability() {
                 <Sprout size={12} />
                 Command-Area Programs
               </p>
-              <h2 className="font-display text-4xl md:text-5xl font-semibold text-neutral-dark tracking-tight leading-[1.05]">
+              <h2 className="font-display text-3xl sm:text-4xl md:text-5xl font-semibold text-neutral-dark tracking-tight leading-[1.05]">
                 Sustainability doesn't end at our factory gate.
               </h2>
               <p className="mt-5 text-[15px] md:text-base text-neutral-dark/75 leading-relaxed">
@@ -188,32 +190,32 @@ export default function Sustainability() {
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true, margin: "-60px" }}
               transition={{ duration: 0.7, delay: 0.12 }}
-              className="grid grid-cols-6 grid-rows-6 gap-2.5 md:gap-3 h-[520px] md:h-[620px]"
+              className="grid grid-cols-6 grid-rows-6 gap-2 sm:gap-2.5 md:gap-3 h-[420px] sm:h-[520px] md:h-[620px]"
             >
-              <figure className="col-span-6 row-span-3 rounded-[26px] overflow-hidden">
-                <img
-                  src="/command area/3.png"
+              <figure className="col-span-6 row-span-3 rounded-[18px] sm:rounded-[26px] overflow-hidden">
+                <Img
+                  src="/images/command-area-3.webp"
                   alt="Bagasse cogeneration plant — factory with chimneys powering operations"
                   className="w-full h-full object-cover object-center"
                 />
               </figure>
-              <figure className="col-span-3 row-span-3 rounded-[26px] overflow-hidden">
-                <img
-                  src="/command area/4.png"
+              <figure className="col-span-3 row-span-3 rounded-[18px] sm:rounded-[26px] overflow-hidden">
+                <Img
+                  src="/images/command-area-4.webp"
                   alt="Drone crop monitoring — precision farming in the command area"
                   className="w-full h-full object-cover"
                 />
               </figure>
-              <figure className="col-span-3 row-span-2 rounded-[26px] overflow-hidden">
-                <img
-                  src="/command area/2.png"
+              <figure className="col-span-3 row-span-2 rounded-[18px] sm:rounded-[26px] overflow-hidden">
+                <Img
+                  src="/images/command-area-2.webp"
                   alt="Water treatment & farm pond — zero liquid discharge in the command area"
                   className="w-full h-full object-cover object-center"
                 />
               </figure>
-              <figure className="col-span-3 row-span-1 rounded-[26px] overflow-hidden">
-                <img
-                  src="/command area/1.png"
+              <figure className="col-span-3 row-span-1 rounded-[18px] sm:rounded-[26px] overflow-hidden">
+                <Img
+                  src="/images/command-area-1.webp"
                   alt="Drip irrigation lines on young cane — precision water use"
                   className="w-full h-full object-cover object-center"
                 />
@@ -225,7 +227,7 @@ export default function Sustainability() {
 
       <section className="relative py-20 md:py-28">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="relative rounded-[40px] md:rounded-[48px] overflow-hidden bg-neutral-dark text-neutral-light p-8 md:p-14 lg:p-18">
+          <div className="relative rounded-[28px] sm:rounded-[40px] md:rounded-[48px] overflow-hidden bg-neutral-dark text-neutral-light p-6 sm:p-8 md:p-14 lg:p-18">
             <div
               aria-hidden
               className="absolute inset-0 opacity-20 bg-[radial-gradient(circle_at_25%_30%,rgba(76,175,80,0.8),transparent_50%),radial-gradient(circle_at_80%_75%,rgba(198,142,23,0.8),transparent_50%)]"
@@ -236,7 +238,7 @@ export default function Sustainability() {
                   <Factory size={13} />
                   Sanjivani Group — Shared Narrative
                 </p>
-                <h2 className="font-display text-3xl md:text-4xl lg:text-5xl font-semibold leading-[1.05] tracking-tight">
+                <h2 className="font-display text-[1.75rem] sm:text-3xl md:text-4xl lg:text-5xl font-semibold leading-[1.1] sm:leading-[1.05] tracking-tight">
                   Our sustainability story flows into the Chemical Division.
                 </h2>
                 <p className="mt-5 text-sm md:text-base text-white/78 leading-relaxed max-w-xl">
